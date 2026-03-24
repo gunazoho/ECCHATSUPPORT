@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EC Support Central</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com" rel="stylesheet">
+
+<style>
+body{
+    font-family:Segoe UI,sans-serif;
+    background:linear-gradient(135deg,#1f4037,#99f2c8);
+    margin:0;color:#fff
+}
+
+.header{
+    position:sticky;top:0;
+    background:#000a;
+    padding:10px;text-align:center;
+    backdrop-filter:blur(8px);
+    z-index: 1000;
+}
+
+h1{margin:5px;font-size:24px}
+.tagline{font-size:13px;opacity:.8}
+
+input{
+    margin-top:8px;width:60%;
+    padding:8px;border-radius:20px;
+    border:none;outline:none
+}
+
+.section{margin:20px}
+
+.section-title{
+    font-size:18px;margin-bottom:10px;
+    border-left:4px solid gold;
+    padding:6px;
+    background:#0006;
+    position:sticky;top:70px;
+    z-index: 100;
+}
+
+.container{
+    display:flex;flex-wrap:wrap;
+    gap:12px
+}
+
+.card{
+    width:200px;padding:12px;
+    border-radius:10px;
+    background:#fff2;
+    text-decoration:none;color:#fff;
+    transition:.3s
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:#fff3
+}
+
+.icon{
+    font-size:32px;color:gold
+}
+
+.title{font-weight:bold}
+.subtitle{font-size:12px;opacity:.8}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>EC Support Central</h1>
+    <p class="tagline">All Reports, Tools & Support in one place</p>
+    <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchCards()">
+</div>
+
+<!-- REPORTS -->
+<div class="section">
+    <div class="section-title">📊 Reports</div>
+    <div class="container">
+        <a class="card" href="https://dcreports.wiki.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">calendar_month</div>
+            <div class="title">Weekly Report</div>
+            <div class="subtitle">All Vertical</div>
+        </a>
+        <a class="card" href="https://dcreports.wiki.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">groups</div>
+            <div class="title">EC Vertical</div>
+            <div class="subtitle">Monday Meeting</div>
+        </a>
+        <a class="card" href="https://dcreports.wiki.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">calendar_view_month</div>
+            <div class="title">Monthly Report</div>
+            <div class="subtitle">Leo</div>
+        </a>
+        <a class="card" href="https://dcreports.wiki.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">insights</div>
+            <div class="title">Yearly Report</div>
+        </a>
+        <a class="card" href="https://analytics.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">smart_toy</div>
+            <div class="title">BOT Report</div>
+        </a>
+    </div>
+</div>
+
+<!-- TOOLS -->
+<div class="section">
+    <div class="section-title">🛠 Tools</div>
+    <div class="container">
+        <a class="card" href="http://aet-uemsuprr:8090/" target="_blank">
+            <div class="icon material-symbols-outlined">task_alt</div>
+            <div class="title">BOD - EOD Tool</div>
+        </a>
+        <a class="card" href="https://sheet.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">table_chart</div>
+            <div class="title">Module vs Developer</div>
+        </a>
+        <a class="card" href="https://forms.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">edit_calendar</div>
+            <div class="title">Leave Apply Form</div>
+            <div class="subtitle">Submit Leave</div>
+        </a>
+        <a class="card" href="https://forms.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">analytics</div>
+            <div class="title">Leave Tracker Report</div>
+            <div class="subtitle">View Records</div>
+        </a>
+    </div>
+</div>
+
+<!-- DOCUMENTS -->
+<div class="section">
+    <div class="section-title">📄 Documents</div>
+    <div class="container">
+        <a class="card" href="https://dcsupportperformance.wiki.zoho.in" target="_blank">
+            <div class="icon material-symbols-outlined">description</div>
+            <div class="title">Document Request</div>
+        </a>
+
+        <!-- NEW HIGH PRIORITY ITEM -->
+        
+            <div class="icon material-symbols-outlined">priority_high</div>
+            <div class="title">High Priority</div>
+            <div class="subtitle">Document Request</div>
+        </a>
+
+        
+            <div class="icon material-symbols-outlined">picture_as_pdf</div>
+            <div class="title">Long Chat to PDF</div>
+            <div class="subtitle">Create & Export</div>
+        </a>
+    </div>
+</div>
+
+<!-- SUPPORT -->
+<div class="section">
+    <div class="section-title">💬 Support</div>
+    <div class="container">
+        <a class="card" href="https://salesiq.zoho.com" target="_blank">
+            <div class="icon material-symbols-outlined">support_agent</div>
+            <div class="title">SALESIQ</div>
+        </a>
+    </div>
+</div>
+
+<script>
+function searchCards(){
+    let input=document.getElementById("searchInput").value.toLowerCase();
+    document.querySelectorAll(".card").forEach(c=>{
+        c.style.display=c.innerText.toLowerCase().includes(input)?"block":"none";
+    });
+}
+</script>
+
+</body>
+</html>
